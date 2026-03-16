@@ -1,0 +1,7 @@
+IRRATIONAL — here's how it all works:
+The π stream — 1000 digits of π hardcoded. Each digit maps to a chromatic note: 0=C, 1=C#, 2=D, 3=D#, 4=E, 5=F, 6=F#, 7=G, 8=G#, 9=A. The melody is genuinely non-repeating and never resolves because π is irrational. Hit ▶ PLAY to start.
+The breathing rhythm — the +3/−2/+1 pulse from the original site: every 6 steps, 3 play (inhale), 2 are skipped (exhale, the notes are "pruned"), 1 sustains (hold). The Inhale/Exhale/Hold segments light up in the transport section so you can see which phase you're in.
+Zeta helix — toggle the ζ button to activate. Every Phrase Len steps (default 6), the octave register inverts — the melody folds through itself around the midpoint of your octave range, mirroring the Riemann zeta function's critical line at Re=½.
+The waterfall — each digit column drops into a row corresponding to its chromatic note (low notes at bottom, high at top). Columns scroll left as new digits arrive, the newest three glow with their colour. The scan line marks the current play position.
+Octave distribution — rather than all notes in one octave, each digit gets its octave via a golden-ratio hash (digit × φ mod octRange), spreading the melody across your chosen range for a more interesting voicing.
+Controls — Tempo (20–240 BPM), Swing, Base Octave, Octave Range, full ADSR, Cutoff/Resonance, Hall Reverb. Waveform selector changes the voice character — Sine gives that calm meditation quality, Sawtooth makes it more aggressive and mathematical.
